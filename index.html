@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF7E8">
+<title>🐶 깜비네 추천템 | 강아지 간식·산책·잠자리·집밥 꿀템 모음</title>
+<meta name="description" content="프렌치불독 깜비네가 자주 찾는 강아지 간식·영양제·산책·잠자리·생활·집밥 꿀템을 한곳에 모은 링크 모음판 🐾 (쿠팡 파트너스 활동 안내 포함)">
+<meta property="og:title" content="🐶 깜비네 추천템">
+<meta property="og:description" content="강아지 집사님들을 위한 간식·산책·잠자리·집밥 꿀템 링크 모음 💛">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jua&family=Gowun+Dodum&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#FFF7E8;
+    --cream2:#FFEFD2;
+    --card:#FFFFFF;
+    --line:#F2DFC0;
+    --ink:#4A3423;
+    --ink-soft:#8A6E56;
+    --accent:#FF8A3D;
+    --accent-dark:#D2611A;
+    --yellow:#FFE9A8;
+    --shadow:rgba(225,196,150,.5);
+    --radius:22px;
+  }
+  *{box-sizing:border-box;}
+  [hidden]{display:none !important;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;
+    min-height:100vh;
+    color:var(--ink);
+    font-family:"Jua","Gowun Dodum","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    line-height:1.5;
+    background-color:var(--cream);
+    background-image:
+      radial-gradient(circle at 8% 6%, rgba(255,210,87,.28) 0 26px, transparent 27px),
+      radial-gradient(circle at 92% 11%, rgba(255,138,61,.14) 0 34px, transparent 35px),
+      radial-gradient(circle at 18% 46%, rgba(124,196,127,.14) 0 24px, transparent 25px),
+      radial-gradient(circle at 88% 58%, rgba(255,210,87,.22) 0 30px, transparent 31px),
+      radial-gradient(circle at 10% 88%, rgba(255,138,61,.10) 0 28px, transparent 29px),
+      radial-gradient(circle at 80% 92%, rgba(124,196,127,.12) 0 22px, transparent 23px);
+  }
+  .wrap{max-width:560px;margin:0 auto;padding:0 0 40px;position:relative;}
+
+  /* ── 헤더 ── */
+  .hero{padding:30px 20px 10px;text-align:center;}
+  .hero-badge{
+    display:inline-block;background:var(--yellow);color:#7A4B12;
+    font-size:13px;padding:6px 14px;border-radius:999px;
+    box-shadow:0 2px 0 #F0CF74;letter-spacing:-.2px;
+  }
+  h1{
+    font-size:36px;line-height:1.15;margin:14px 0 8px;letter-spacing:-1px;
+    color:#4A2F16;text-shadow:0 3px 0 #FFFFFF, 0 6px 0 rgba(255,210,87,.35);
+  }
+  .tagline{
+    margin:0 auto;max-width:440px;font-size:15px;color:#6B4F36;
+    font-family:"Gowun Dodum","Apple SD Gothic Neo",sans-serif;word-break:keep-all;
+  }
+  .tagline b{color:var(--accent-dark);}
+  .disclosure{
+    margin:14px auto 0;max-width:440px;padding:10px 14px;
+    background:#FFF1D6;border:1.5px dashed #E6C583;border-radius:16px;
+    font-family:"Gowun Dodum","Apple SD Gothic Neo",sans-serif;
+    font-size:12.5px;line-height:1.45;color:#7A5B3A;text-align:left;
+  }
+  .hint{margin:12px 0 0;font-size:13px;color:#A08466;}
+
+  /* ── 카테고리 칩 ── */
+  .chips{
+    position:sticky;top:0;z-index:10;
+    display:flex;gap:8px;overflow-x:auto;padding:14px 16px 12px;
+    background:linear-gradient(to bottom, var(--cream) 72%, rgba(255,247,232,0));
+    -webkit-overflow-scrolling:touch;scrollbar-width:none;
+  }
+  .chips::-webkit-scrollbar{display:none;}
+  .chip{
+    flex:0 0 auto;appearance:none;border:2px solid var(--line);background:#FFFFFF;
+    color:var(--ink);font-family:inherit;font-size:14px;padding:8px 14px;
+    border-radius:999px;cursor:pointer;white-space:nowrap;
+    box-shadow:0 2px 0 var(--shadow);transition:transform .1s ease;
+  }
+  .chip:active{transform:translateY(1px);}
+  .chip.is-active{background:var(--accent);border-color:var(--accent);color:#FFFFFF;box-shadow:0 2px 0 #C9591A;}
+
+  /* ── 섹션 ── */
+  main{padding:4px 16px 0;}
+  .group{margin:0 0 26px;}
+  .group h2{
+    display:flex;align-items:center;gap:8px;margin:6px 4px 12px;
+    font-size:20px;letter-spacing:-.4px;color:#4A2F16;
+  }
+  .group h2 .mini{
+    font-size:12px;font-weight:400;color:#9A7C5C;margin-left:4px;
+    font-family:"Gowun Dodum","Apple SD Gothic Neo",sans-serif;
+  }
+  .cards{display:flex;flex-direction:column;gap:12px;}
+
+  /* ── 카드 ── */
+  .card{
+    display:flex;align-items:center;gap:14px;
+    background:var(--card);border:2px solid var(--line);border-radius:var(--radius);
+    padding:14px 14px 14px 14px;text-decoration:none;color:inherit;
+    box-shadow:0 4px 0 var(--shadow);
+    transition:transform .12s ease, box-shadow .12s ease;
+    -webkit-tap-highlight-color:transparent;
+  }
+  a.card:active{transform:translateY(3px);box-shadow:0 1px 0 var(--shadow);}
+  a.card:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+  .ico{
+    flex:0 0 56px;width:56px;height:56px;border-radius:18px;
+    display:grid;place-items:center;font-size:29px;background:var(--cream2);
+    line-height:1;
+  }
+  .body{flex:1;min-width:0;display:block;}
+  .name{display:block;font-size:17px;line-height:1.3;letter-spacing:-.2px;}
+  .desc{
+    display:block;font-size:13px;line-height:1.4;color:var(--ink-soft);margin-top:3px;
+    font-family:"Gowun Dodum","Apple SD Gothic Neo",sans-serif;word-break:keep-all;
+  }
+  .go{
+    display:inline-block;margin-top:8px;font-size:12.5px;line-height:1;
+    background:#FFE9D2;color:var(--accent-dark);padding:6px 11px;border-radius:999px;
+  }
+  .top-badge{
+    display:inline-block;vertical-align:middle;margin-left:6px;
+    background:var(--accent);color:#FFFFFF;font-size:11px;letter-spacing:0;
+    padding:3px 8px;border-radius:999px;
+  }
+  .chevron{flex:0 0 auto;font-size:20px;color:#E0B77A;padding-left:2px;}
+
+  /* ── 링크 준비 중(미생성) 카드 ── */
+  .card.pending{
+    border-style:dashed;border-color:#DCC7A6;background:#FFFBF3;
+    box-shadow:none;cursor:default;
+  }
+  .card.pending .ico{background:#F3EBDC;filter:grayscale(.25);}
+  .card.pending .name{color:#6E5A47;}
+  .card.pending .desc{color:#9A8672;}
+  .badge{
+    display:inline-block;margin-top:8px;font-size:12px;line-height:1;
+    background:#F1E7D6;color:#8B7459;padding:6px 11px;border-radius:999px;
+  }
+
+  /* ── 푸터 ── */
+  footer{
+    margin:8px 16px 0;padding:18px 16px 8px;text-align:center;
+    border-top:1.5px dashed var(--line);
+  }
+  .foot-disclosure{
+    font-family:"Gowun Dodum","Apple SD Gothic Neo",sans-serif;
+    font-size:12.5px;line-height:1.5;color:#7A5B3A;margin:0 0 8px;word-break:keep-all;
+  }
+  .foot-small{font-size:12px;color:#A08466;margin:0 0 8px;line-height:1.5;}
+  .foot-brand{font-size:15px;color:#6B4F36;margin:0;}
+  .foot-brand b{color:var(--accent-dark);}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!--
+    ══════════════════════════════════════════════════════════════
+    🐶 깜비네 추천템 — 인스타그램 @happy_button_kr 프로필 링크용 링크 모음판
+    · 쿠팡 파트너스 계정: AF1374504 (국보 오빠)
+    · 2026-12-27 GitHub Pages 공개 배포판
+    · 공개 화면에는 2026-12-27 curl -sI로 302 + lptag=AF1374504 검증이 끝난
+      카드 19개만 보이도록, 아직 단축 링크가 없는 data-pending 카드 7장과
+      코밤·급수기 섹션·필터 칩은 hidden 처리해 두었습니다.
+    · 링크가 발급되면 각 data-pending 카드·섹션·칩의 hidden을 빼고
+      카드(div)를 앵커(a)로 바꾸면 됩니다. (로컬 원본 README.md 참고)
+    ══════════════════════════════════════════════════════════════
+  -->
+
+  <header class="hero">
+    <div class="hero-badge">🐾 깜비가 고른 집사 필수템</div>
+    <h1>🐶 깜비네 추천템</h1>
+    <p class="tagline">프렌치불독 깜비네가 자주 찾는 <b>강아지 간식 · 산책 · 잠자리 · 집밥</b> 꿀템을 한곳에 모았어요 💛</p>
+    <p class="disclosure">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+    <p class="hint">👇 상품 카드를 누르면 쿠팡으로 이동해요!</p>
+  </header>
+
+  <nav class="chips" aria-label="카테고리 선택">
+    <button class="chip is-active" type="button" data-filter="all" aria-pressed="true">전체</button>
+    <button class="chip" type="button" data-filter="treat" aria-pressed="false">🍠 간식</button>
+    <button class="chip" type="button" data-filter="walk" aria-pressed="false">🐾 산책·놀이</button>
+    <button class="chip" type="button" data-filter="sleep" aria-pressed="false">🛏️ 잠자리</button>
+    <button class="chip" type="button" data-filter="balm" aria-pressed="false" hidden>🐽 코밤·케어</button>
+    <button class="chip" type="button" data-filter="water" aria-pressed="false" hidden>🚰 급수기</button>
+    <button class="chip" type="button" data-filter="food" aria-pressed="false">🍲 집밥·야식</button>
+  </nav>
+
+  <main>
+
+    <!-- ══════════ 1. 간식·영양제 (검증 링크) ══════════ -->
+    <section class="group" data-group="treat">
+      <h2>🍠 깜비의 최애 간식 · 영양제</h2>
+      <div class="cards">
+
+        <a class="card" data-cat="treat" data-code="jAU46tNanI" data-verified="true"
+           href="https://link.coupang.com/a/jAU46tNanI" target="_blank" rel="noopener noreferrer nofollow sponsored">
+          <span class="ico" aria-hidden="true">🍠</span>
+          <span class="body">
+            <span class="name">탐사 강아지 고구마말랭이 간식 1kg<span class="top-badge">BEST</span></span>
+            <span class="desc">쫄깃달콤 국민 강아지 간식 · 대용량 1kg</span>
+            <span class="go">쿠팡에서 보러 가기 →</span>
+          </span>
+          <span class="chevron" aria-hidden="true">›</span>
+        </a>
+
+        <a class="card" data-cat="treat" data-code="jAU8DVUlCS" data-verified="true"
+           href="https://link.coupang.com/a/jAU8DVUlCS" target="_blank" rel="noopener noreferrer nofollow sponsored">
+          <span class="ico" aria-hidden="true">💚</span>
+          <span class="body">
+            <span class="name">페토메디 강아지 락토 생유산균 600 · 60포</span>
+            <span class="desc">배변 냄새·장 건강에 잘 챙겨 주는 유산균</span>
+            <span class="go">쿠팡에서 보러 가기 →</span>
+          </span>
+          <span class="chevron" aria-hidden="true">›</span>
+        </a>
+
+        <a class="card" data-cat="treat" data-code="jusEdBNuPQ" data-verified="true"
+           href="https://link.coupang.com/a/jusEdBNuPQ" target="_blank" rel="noopener noreferrer nofollow sponsored">
+          <span class="ico" aria-hidden="true">🍖</span>
+          <span class="body">
+            <span class="name">굿데이 강아지 오리가슴살 육포 스틱 300g</span>
+            <span class="desc">기름지지 않고 잘 찢어지는 고단백 간식</span>
+            <span class="go">쿠팡에서 보러 가기 →</span>
+          </span>
+          <span class="chevron" aria-hidden="true">›</span>
+        </a>
+
+        <a class="card" data-cat="treat" data-code="juDvcKDqCG" data-verified="true"
+           href="https://link.coupang.com/a/juDvcKDqCG" target="_blank" rel="noopener noreferrer nofollow sponsored">
+          <span class="ico" aria-hidden="true">🦷</span>
+          <span class="body">
+            <span class="name">그리니즈 강아지 덴탈껌 티니 오리지널 170g</span>
+            <span class="desc">양치 대신 씹어 주는 치석 케어 껌</span>
+            <span class="go">쿠팡에서 보러 가기 →</span>
+          </span>
+          <span class="chevron" aria-hidden="true">›</span>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- ══════════ 2. 산책·노즈워크·놀이 (검증 링크) ══════════ -->
+    <section class="group" data-group="walk">
+      <h2>🐾 산책 · 노즈워크 · 놀이</h2>
+      <div class="cards">
+
+        <a class="card" data-cat="walk" data-code="jusPcr8Cwm" data-verified="true"
+           href="https://link.coupang.com/a/jusPcr8Cwm" target="_blank" rel="noopener noreferrer nofollow sponsored">
+          <span class="ico" aria-hidden="true">⚽</span>
+          <span class="body">
+            <span class="name">탐사 강아지 노즈워크 볼 장난감</span>
+            <span class="desc">혼자 있는 시간에도 코 쓰며 노는 볼 장난감</span>
+            <span class="go">쿠팡에서 보러 가기 →</span>
+          </span>
+          <span class="chevron" aria-hidden="true">›</span>
+        </a>
+
+        <a class="card" data-cat="walk" data-code="jusr7rQg68" data-verified="true"
+           href="https://link.coupang.com/a/jusr7rQg68" target="_blank" rel="noopener noreferrer nofollow sponsored">
+          <span class="ico" aria-hidden="true">🦮</span>
+          <span class="body">
+            <span class="name">도그아이 반려견 H형 하네스 가슴줄</span>
+            <span class="desc">목 대신 가슴으로 잡아 주는 산책 하네스</span>
+            <span class="go">쿠팡에서 보러 가기 →</span>
+          </span>
+          <span class="chevron" aria-hidden="true">›</span>
+        </a>
+
+        <a class="card" data-cat="walk" data-code="juDwGnOkvY" data-verified="true"
+           href="https://link.coupang.com/a/juDwGnOkvY" target="_blank" rel="noopener noreferrer nofollow sponsored">
+          <span class="ico" aria-hidden="true">🧩</span>
+          <span class="body">
+            <span class="name">코멧 펫 반려동물 퍼즐 매트 10장</span>
+            <span class="desc">미끄러운 바닥·관절 보호 · 눕방 깜비 필수템</span>
+            <span class="go">쿠팡에서 보러 가기 →</span>
+          </span>
+          <span class="chevron" aria-hidden="true">›</span>
+        </a>
+
+        <a class="card" data-cat="walk" data-code="jus30SZy2K" data-verified="true"
+           href="https://link.coupang.com/a/jus30SZy2K" target="_blank" rel="noopener noreferrer nofollow sponsored">
+          <span class="ico" aria-hidden="true">🧥</span>
+          <span class="body">
+            <span class="name">멍케어 강아지 패딩 올인원 누빔 하네스</span>
+            <span class="desc">겨울 산책에 턱시도처럼 입는 방한 올인원</span>
+            <span class="go">쿠팡에서 보러 가기 →</span>
+          </span>
+          <span class="chevron" aria-hidden="true">›</span>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- ══════════ 3. 잠자리·생활 (검증 링크) ══════════ -->
+    <section class="group" data-group="sleep">
+      <h2>🛏️ 잠자리 · 생활</h2>
+      <div class="cards">
+
+        <a class="card" data-cat="sleep" data-code="jusTxefXpI" data-verified="true"
+           href="https://link.coupang.com/a/jusTxefXpI" target="_blank" rel="noopener noreferrer nofollow sponsored">
+          <span class="ico" aria-hidden="true">🛋️</span>
+          <span class="body">
+            <span class="name">코멧 펫 강아지 쿠션 (그레이)</span>
+            <span class="desc">하루 종일 누워 있는 깜비의 달콤한 낮잠 자리</span>
+            <span class="go">쿠팡에서 보러 가기 →</span>
+          </span>
+          <span class="chevron" aria-hidden="true">›</span>
+        </a>
+
+        <a class="card" data-cat="sleep" data-code="juDyaTvUR2" data-verified="true"
+           href="https://link.coupang.com/a/juDyaTvUR2" target="_blank" rel="noopener noreferrer nofollow sponsored">
+          <span class="ico" aria-hidden="true">🧸</span>
+          <span class="body">
+            <span class="name">더페피 포근포근 펫 담요 겸 이불</span>
+            <span class="desc">자다가 버둥거릴 때 덮어 주는 겨울 필수 담요</span>
+            <span class="go">쿠팡에서 보러 가기 →</span>
+          </span>
+          <span class="chevron" aria-hidden="true">›</span>
+        </a>
+
+        <a class="card" data-cat="sleep" data-code="juDSwaVKrk" data-verified="true"
+           href="https://link.coupang.com/a/juDSwaVKrk" target="_blank" rel="noopener noreferrer nofollow sponsored">
+          <span class="ico" aria-hidden="true">🔥</span>
+          <span class="body">
+            <span class="name">견행묘행 강아지 온열매트 (모카브라운)</span>
+            <span class="desc">추운 날 냥냥이·댕댕이 몸 녹여 주는 보온 매트</span>
+            <span class="go">쿠팡에서 보러 가기 →</span>
+          </span>
+          <span class="chevron" aria-hidden="true">›</span>
+        </a>
+
+        <a class="card" data-cat="sleep" data-code="jus65BZkse" data-verified="true"
+           href="https://link.coupang.com/a/jus65BZkse" target="_blank" rel="noopener noreferrer nofollow sponsored">
+          <span class="ico" aria-hidden="true">🧻</span>
+          <span class="body">
+            <span class="name">탐사 실속형 배변패드 100개입 × 2팩</span>
+            <span class="desc">집사 필수 생필품 · 넉넉하게 쟁여 두는 배변패드</span>
+            <span class="go">쿠팡에서 보러 가기 →</span>
+          </span>
+          <span class="chevron" aria-hidden="true">›</span>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- ══════════ 4. 코밤·보습 케어 — 전부 링크 준비 중(data-pending) ══════════ -->
+    <section class="group" data-group="balm" hidden>
+      <h2>🐽 깜비 코밤 · 보습 케어 <span class="mini">링크 준비 중</span></h2>
+      <div class="cards">
+
+        <!-- ▶ 새 링크: 퓨어프렌즈 강아지 보습밤(코·발바닥) 180ml / 쿠팡 상품번호 6349409279
+             검색 URL: https://www.coupang.com/np/search?q=%ED%93%A8%EC%96%B4%ED%94%84%EB%A0%8C%EC%A6%88%20%EA%B0%95%EC%95%84%EC%A7%80%20%EB%B3%B4%EC%8A%B5%EB%B0%A4 -->
+        <div class="card pending" data-cat="balm" data-pending="true" hidden data-product-id="6349409279"
+             data-search-url="https://www.coupang.com/np/search?q=%ED%93%A8%EC%96%B4%ED%94%84%EB%A0%8C%EC%A6%88%20%EA%B0%95%EC%95%84%EC%A7%80%20%EB%B3%B4%EC%8A%B5%EB%B0%A4">
+          <span class="ico" aria-hidden="true">🐽</span>
+          <span class="body">
+            <span class="name">퓨어프렌즈 강아지 보습밤 (코·발바닥) 180ml<span class="top-badge">추천</span></span>
+            <span class="desc">리뷰 3,600개 넘는 코·발바닥 멀티 보습밤</span>
+            <span class="badge">링크 준비 중</span>
+          </span>
+        </div>
+
+        <!-- ▶ 새 링크: 나나봉봉 코코넛오일 코밤 60ml / 쿠팡 상품번호 9427734316
+             검색 URL: https://www.coupang.com/np/search?q=%EB%82%98%EB%82%98%EB%B4%89%EB%B4%89%20%EC%BD%94%EB%B0%A4 -->
+        <div class="card pending" data-cat="balm" data-pending="true" hidden data-product-id="9427734316"
+             data-search-url="https://www.coupang.com/np/search?q=%EB%82%98%EB%82%98%EB%B4%89%EB%B4%89%20%EC%BD%94%EB%B0%A4">
+          <span class="ico" aria-hidden="true">🥥</span>
+          <span class="body">
+            <span class="name">나나봉봉 코코넛오일 강아지·고양이 코밤 60ml</span>
+            <span class="desc">로켓배송 · 가성비 입문용 코밤·발바닥 보습제</span>
+            <span class="badge">링크 준비 중</span>
+          </span>
+        </div>
+
+        <!-- ▶ 새 링크: 정글몬스터 반려동물 세라마이독 밤 40g (3개) / 쿠팡 상품번호 8629053566
+             검색 URL: https://www.coupang.com/np/search?q=%EC%A0%95%EA%B8%80%EB%AA%AC%EC%8A%A4%ED%84%B0%20%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%8F%85%20%EB%B0%A4 -->
+        <div class="card pending" data-cat="balm" data-pending="true" hidden data-product-id="8629053566"
+             data-search-url="https://www.coupang.com/np/search?q=%EC%A0%95%EA%B8%80%EB%AA%AC%EC%8A%A4%ED%84%B0%20%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%8F%85%20%EB%B0%A4">
+          <span class="ico" aria-hidden="true">🌿</span>
+          <span class="body">
+            <span class="name">정글몬스터 반려동물 세라마이독 밤 40g</span>
+            <span class="desc">세라마이드 보습·진정 밤 · 로켓배송</span>
+            <span class="badge">링크 준비 중</span>
+          </span>
+        </div>
+
+        <!-- ▶ 새 링크: 펫또마망 강아지 미끄럼방지 풋크림 30ml / 쿠팡 상품번호 8787617821
+             검색 URL: https://www.coupang.com/np/search?q=%ED%8E%AB%EB%98%90%EB%A7%88%EB%A7%9D%20%ED%92%8B%ED%81%AC%EB%A6%BC -->
+        <div class="card pending" data-cat="balm" data-pending="true" hidden data-product-id="8787617821"
+             data-search-url="https://www.coupang.com/np/search?q=%ED%8E%AB%EB%98%90%EB%A7%88%EB%A7%9D%20%ED%92%8B%ED%81%AC%EB%A6%BC">
+          <span class="ico" aria-hidden="true">🐾</span>
+          <span class="body">
+            <span class="name">펫또마망 강아지 미끄럼방지 풋크림 30ml</span>
+            <span class="desc">코가 아니라 발바닥 전용 · 리뷰 1,200개 넘는 풋크림</span>
+            <span class="badge">링크 준비 중</span>
+          </span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══════════ 5. 급수기·밥통 — 전부 링크 준비 중(data-pending) ══════════ -->
+    <section class="group" data-group="water" hidden>
+      <h2>🚰 깜비 밥통 · 물통 (급수기·급식기) <span class="mini">링크 준비 중</span></h2>
+      <div class="cards">
+
+        <!-- ▶ 새 링크: 딩동펫 퓨어 심플 반자동 급수기 3.8L / 쿠팡 상품번호 8351355933
+                    + 딩동펫 퓨어 심플 반자동 급식기 2.1kg / 쿠팡 상품번호 8351355932
+             검색 URL: https://www.coupang.com/np/search?q=%EB%94%A9%EB%8F%99%ED%8E%AB%20%EB%B0%98%EC%9E%90%EB%8F%99%20%EA%B8%89%EC%88%98%EA%B8%B0%203.8L -->
+        <div class="card pending" data-cat="water" data-pending="true" hidden data-product-id="8351355933,8351355932"
+             data-search-url="https://www.coupang.com/np/search?q=%EB%94%A9%EB%8F%99%ED%8E%AB%20%EB%B0%98%EC%9E%90%EB%8F%99%20%EA%B8%89%EC%88%98%EA%B8%B0%203.8L">
+          <span class="ico" aria-hidden="true">💧</span>
+          <span class="body">
+            <span class="name">딩동펫 퓨어 심플 반자동 급수기 3.8L + 급식기 2.1kg<span class="top-badge">추천</span></span>
+            <span class="desc">물통 3.8L + 사료통 2.1kg 분리형 세트 · 각 7,980원</span>
+            <span class="badge">링크 준비 중</span>
+          </span>
+        </div>
+
+        <!-- ▶ 새 링크: 윌로우랩 대용량 반자동 급식기 급수기 2.1kg 3.8L 세트 / 쿠팡 상품번호 9739131759
+             검색 URL: https://www.coupang.com/np/search?q=%EC%9C%8C%EB%A1%9C%EC%9A%B0%EB%9E%A9%203.8L%20%EA%B8%89%EC%8B%9D%EA%B8%B0%20%EA%B8%89%EC%88%98%EA%B8%B0%20%EC%84%B8%ED%8A%B8 -->
+        <div class="card pending" data-cat="water" data-pending="true" hidden data-product-id="9739131759"
+             data-search-url="https://www.coupang.com/np/search?q=%EC%9C%8C%EB%A1%9C%EC%9A%B0%EB%9E%A9%203.8L%20%EA%B8%89%EC%8B%9D%EA%B8%B0%20%EA%B8%89%EC%88%98%EA%B8%B0%20%EC%84%B8%ED%8A%B8">
+          <span class="ico" aria-hidden="true">🚰</span>
+          <span class="body">
+            <span class="name">윌로우랩 대용량 반자동 급식기·급수기 3.8L 세트</span>
+            <span class="desc">사료 2.1kg + 물 3.8L 한 번에 담는 분리형 세트</span>
+            <span class="badge">링크 준비 중</span>
+          </span>
+        </div>
+
+        <!-- ▶ 새 링크: 로제코 반려동물 자동 급식기 3L + 급수기 2L 세트 / 쿠팡 상품번호 8527589632
+             검색 URL: https://www.coupang.com/np/search?q=%EB%A1%9C%EC%A0%9C%EC%BD%94%20%EC%9E%90%EB%8F%99%20%EA%B8%89%EC%8B%9D%EA%B8%B0%203L%20%EA%B8%89%EC%88%98%EA%B8%B0%202L -->
+        <div class="card pending" data-cat="water" data-pending="true" hidden data-product-id="8527589632"
+             data-search-url="https://www.coupang.com/np/search?q=%EB%A1%9C%EC%A0%9C%EC%BD%94%20%EC%9E%90%EB%8F%99%20%EA%B8%89%EC%8B%9D%EA%B8%B0%203L%20%EA%B8%89%EC%88%98%EA%B8%B0%202L">
+          <span class="ico" aria-hidden="true">🥣</span>
+          <span class="body">
+            <span class="name">로제코 스테인리스 자동 급식기 3L + 급수기 2L</span>
+            <span class="desc">스테인리스 그릇이라 턱드름 걱정 적은 프리미엄 세트</span>
+            <span class="badge">링크 준비 중</span>
+          </span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══════════ 6. 집밥·야식 꿀템 (검증 링크) ══════════ -->
+    <section class="group" data-group="food">
+      <h2>🍲 집사도 챙겨 먹는 집밥 · 야식 꿀템</h2>
+      <div class="cards">
+
+        <a class="card" data-cat="food" data-code="jx9BLrDOV2" data-verified="true"
+           href="https://link.coupang.com/a/jx9BLrDOV2" target="_blank" rel="noopener noreferrer nofollow sponsored">
+          <span class="ico" aria-hidden="true">🥩</span>
+          <span class="body">
+            <span class="name">곰곰 한돈 삼겹살 구이용 (냉장)</span>
+            <span class="desc">집에서 즐기는 삼겹살 파티용 · 로켓프레시</span>
+            <span class="go">쿠팡에서 보러 가기 →</span>
+          </span>
+          <span class="chevron" aria-hidden="true">›</span>
+        </a>
+
+        <a class="card" data-cat="food" data-code="jMUj1YpR6a" data-verified="true"
+           href="https://link.coupang.com/a/jMUj1YpR6a" target="_blank" rel="noopener noreferrer nofollow sponsored">
+          <span class="ico" aria-hidden="true">🍗</span>
+          <span class="body">
+            <span class="name">맛잽이식품 춘천닭갈비 (냉동 800g)</span>
+            <span class="desc">불향 가득 닭갈비·닭잡채 영상의 그 상품</span>
+            <span class="go">쿠팡에서 보러 가기 →</span>
+          </span>
+          <span class="chevron" aria-hidden="true">›</span>
+        </a>
+
+        <a class="card" data-cat="food" data-code="jupK7FV7ZI" data-verified="true"
+           href="https://link.coupang.com/a/jupK7FV7ZI" target="_blank" rel="noopener noreferrer nofollow sponsored">
+          <span class="ico" aria-hidden="true">🍲</span>
+          <span class="body">
+            <span class="name">곰곰 정통 순대국 (냉동 600g × 5개)</span>
+            <span class="desc">순대국에 사리 넣어 먹는 영상의 국물 한 상</span>
+            <span class="go">쿠팡에서 보러 가기 →</span>
+          </span>
+          <span class="chevron" aria-hidden="true">›</span>
+        </a>
+
+        <a class="card" data-cat="food" data-code="jBydGwN4H6" data-verified="true"
+           href="https://link.coupang.com/a/jBydGwN4H6" target="_blank" rel="noopener noreferrer nofollow sponsored">
+          <span class="ico" aria-hidden="true">🍜</span>
+          <span class="body">
+            <span class="name">면사랑 멸치국수 팩면</span>
+            <span class="desc">5분이면 끝나는 따끈한 멸치국수 · 면요리 영상 출연</span>
+            <span class="go">쿠팡에서 보러 가기 →</span>
+          </span>
+          <span class="chevron" aria-hidden="true">›</span>
+        </a>
+
+        <a class="card" data-cat="food" data-code="jBx0bSSnLw" data-verified="true"
+           href="https://link.coupang.com/a/jBx0bSSnLw" target="_blank" rel="noopener noreferrer nofollow sponsored">
+          <span class="ico" aria-hidden="true">❄️</span>
+          <span class="body">
+            <span class="name">둥지냉면 동치미 물냉면</span>
+            <span class="desc">시원한 동치미 육수 · 집에서 5분 냉면</span>
+            <span class="go">쿠팡에서 보러 가기 →</span>
+          </span>
+          <span class="chevron" aria-hidden="true">›</span>
+        </a>
+
+        <a class="card" data-cat="food" data-code="jBx5M9jhfM" data-verified="true"
+           href="https://link.coupang.com/a/jBx5M9jhfM" target="_blank" rel="noopener noreferrer nofollow sponsored">
+          <span class="ico" aria-hidden="true">🌶️</span>
+          <span class="body">
+            <span class="name">둥지냉면 비빔냉면</span>
+            <span class="desc">새콤매콤 양념장 · 입맛 없을 때 한 그릇</span>
+            <span class="go">쿠팡에서 보러 가기 →</span>
+          </span>
+          <span class="chevron" aria-hidden="true">›</span>
+        </a>
+
+        <a class="card" data-cat="food" data-code="jBxOC7jcFo" data-verified="true"
+           href="https://link.coupang.com/a/jBxOC7jcFo" target="_blank" rel="noopener noreferrer nofollow sponsored">
+          <span class="ico" aria-hidden="true">🥟</span>
+          <span class="body">
+            <span class="name">즉석 칼국수 간편식</span>
+            <span class="desc">면과 육수까지 들어 있는 5분 간편 칼국수</span>
+            <span class="go">쿠팡에서 보러 가기 →</span>
+          </span>
+          <span class="chevron" aria-hidden="true">›</span>
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p class="foot-disclosure">이 포스팅은 쿠팡 파트너스 활동의 일환으로,<br>이에 따른 일정액의 수수료를 제공받습니다.</p>
+    <p class="foot-small">상품 가격·재고·배송 정보는 쿠팡에서 확인해 주세요.<br>이 페이지의 모든 상품은 쿠팡으로 연결됩니다.</p>
+    <p class="foot-brand">🐶 깜비네 추천템 · <b>@happy_button_kr</b></p>
+  </footer>
+
+</div>
+
+<script>
+  (function () {
+    var chips = document.querySelectorAll('.chip:not([hidden])');
+    var groups = document.querySelectorAll('.group:not([hidden])');
+    chips.forEach(function (chip) {
+      chip.addEventListener('click', function () {
+        chips.forEach(function (c) {
+          c.classList.remove('is-active');
+          c.setAttribute('aria-pressed', 'false');
+        });
+        chip.classList.add('is-active');
+        chip.setAttribute('aria-pressed', 'true');
+        var filter = chip.getAttribute('data-filter');
+        groups.forEach(function (g) {
+          g.style.display = (filter === 'all' || g.getAttribute('data-group') === filter) ? '' : 'none';
+        });
+        var nav = document.querySelector('.chips');
+        if (nav && nav.scrollIntoView) { /* keep position */ }
+      });
+    });
+  })();
+</script>
+</body>
+</html>
