@@ -70,6 +70,23 @@
   }
   .hint{margin:12px 0 0;font-size:13px;color:#A08466;}
 
+  /* ── 쿠팡 공식 스토어 대표 버튼 ── */
+  .store-cta{
+    display:flex;align-items:center;justify-content:center;gap:8px;
+    margin:16px auto 2px;max-width:440px;padding:15px 18px;
+    background:linear-gradient(135deg,#FF8A3D,#FF6B2B);color:#FFFFFF;
+    text-decoration:none;font-size:18px;letter-spacing:-.3px;
+    border-radius:18px;box-shadow:0 5px 0 #C9591A, 0 8px 18px rgba(255,107,43,.28);
+    transition:transform .1s ease, box-shadow .1s ease;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .store-cta:active{transform:translateY(3px);box-shadow:0 2px 0 #C9591A;}
+  .store-cta-sub{
+    display:block;margin:8px auto 0;max-width:440px;
+    font-family:"Gowun Dodum","Apple SD Gothic Neo",sans-serif;
+    font-size:12.5px;color:#7A5B3A;
+  }
+
   /* ── 카테고리 칩 ── */
   .chips{
     position:sticky;top:0;z-index:10;
@@ -181,7 +198,13 @@
     <h1>🐶 깜비네 추천템</h1>
     <p class="tagline">프렌치불독 깜비네가 자주 찾는 <b>강아지 간식 · 산책 · 잠자리 · 집밥</b> 꿀템을 한곳에 모았어요 💛</p>
     <p class="disclosure">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
-    <p class="hint">👇 상품 카드를 누르면 쿠팡으로 이동해요!</p>
+    <a class="store-cta" href="https://influencers.coupang.com/s/happybutton" target="_blank" rel="noopener noreferrer nofollow sponsored">
+      <span>🛒</span>
+      <span>쿠팡 공식 스토어 바로가기</span>
+      <span aria-hidden="true">→</span>
+    </a>
+    <span class="store-cta-sub">🔥 깜비네 &amp; 집 필수템 베스트(세제·휴지·김치·사료 등) 한눈에 보기!</span>
+    <p class="hint">👇 아래에서 카테고리별 상품 카드를 눌러도 쿠팡으로 이동해요!</p>
   </header>
 
   <nav class="chips" aria-label="카테고리 선택">
